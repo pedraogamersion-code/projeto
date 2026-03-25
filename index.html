@@ -1,0 +1,40 @@
+><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Notícia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📰 Meu Portal de Notícias</h1>
+</header>
+
+<main class="container">
+    <article class="noticia">
+        <h2 id="titulo">PEIXE ESTRANHO MATA PESSOAS</h2>
+        <p class="data" id="data"></p>
+        <img id="imagem" src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Nusa_Lembongan_Mola_Mola.jpg" alt="">
+      
+
+    
+
+
+<div class="aviso">
+⚠️ Este site faz parte de um experimento acadêmico sobre desinformação. 
+As notícias exibidas podem ser fictícias.
+</div>
+<button onclick="mostrarAnalise()">Ver análise da notícia</button>
+
+<div id="analise" style="display:none;">
+    ❌ Esta notícia contém informações enganosas.<br>
+    ✔️ Não há fontes confiáveis.<br>
+    ✔️ Uso de linguagem sensacionalista.
+</div>
+<button onclick="resposta(true)">Acredito</button>
+<button onclick="resposta(false)">Não acredito</button>
+
+
+

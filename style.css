@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+}
+
+.noticia {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.noticia img {
+    width: 100%;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.data {
+    color: gray;
+    font-size: 14px;
+}
+
+.formulario {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+button {
+    background: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background: #0056b3;
+}
+.categoria {
+    background: #ff3b3b;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.subtitulo {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.info {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+#conteudo p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+.aviso {
+    background: #ffcc00;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
